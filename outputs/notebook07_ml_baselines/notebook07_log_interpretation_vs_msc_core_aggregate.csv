@@ -1,0 +1,9 @@
+WELL,PROPERTY_METHOD,SOURCE_COLUMN,LOG_INTERPRETATION_N,LOG_MEAN,LOG_MEDIAN,LOG_STD,COMPARISON_TYPE,CORE_REFERENCE_MEAN,DIFFERENCE_LOG_MEAN_MINUS_CORE,UNITS,CORE_REFERENCE_GEOMETRIC_MEAN,CORE_REFERENCE_MEDIAN,DIFFERENCE_LOG_MEAN_MINUS_CORE_ARITH
+X-1,PHI,PHIE_DENSITY_SH_CORR,4636,12.38937949717571,11.113317423192317,8.690169375410688,Aggregate distribution comparison only; not depth-matched validation,22.3,-9.91062050282429,percent,,,
+X-1,Sw_Archie,SW_ARCHIE_RWA_SCENARIO_RAW,4628,1266.99393168465,161.8026825518959,4655.042452017153,Aggregate distribution comparison only; not depth-matched validation,,,fraction (reported as percent in LOG columns),,,
+X-1,Sw_Simandoux,SW_SIMANDOUX_RWA_SCENARIO_RAW,4628,115.9803358988054,123.00281548863133,81.5695445151749,Aggregate distribution comparison only; not depth-matched validation,,,fraction (reported as percent in LOG columns),,,
+X-1,k_Timur,K_TIMUR_MD,0,,,,Aggregate distribution comparison only; not depth-matched validation,731.2,,mD,224.2,450.0,
+X-5,PHI,PHIE_DENSITY_SH_CORR,3589,9.46390410169298,9.315999506833213,5.493668826733352,Aggregate distribution comparison only; not depth-matched validation,20.9,-11.436095898307018,percent,,,
+X-5,Sw_Archie,SW_ARCHIE_RWA_SCENARIO_RAW,1175,422.45109582141714,178.05283385780248,1487.4984002824026,Aggregate distribution comparison only; not depth-matched validation,,,fraction (reported as percent in LOG columns),,,
+X-5,Sw_Simandoux,SW_SIMANDOUX_RWA_SCENARIO_RAW,0,,,,Aggregate distribution comparison only; not depth-matched validation,,,fraction (reported as percent in LOG columns),,,
+X-5,k_Timur,K_TIMUR_MD,0,,,,Aggregate distribution comparison only; not depth-matched validation,587.7,,mD,36.2,81.0,
